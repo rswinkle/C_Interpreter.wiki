@@ -3,5 +3,5 @@
 Here you'll find more information than is provided in the README
 
 = User Guide
-* Building[Building]
-* Tests[Tests]
+* https://github.com/rswinkle/C_Interpreter/wiki/Building[Building]
+* https://github.com/rswinkle/C_Interpreter/wiki/Tests[Tests]
